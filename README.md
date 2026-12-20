@@ -26,5 +26,5 @@ A chess engine with a GUI. It implements the full rules and uses alpha-beta sear
 
 ```console
 $ echo $STACK
-python  c#
+python  c#  Java  TypeScript  Node
 ```
